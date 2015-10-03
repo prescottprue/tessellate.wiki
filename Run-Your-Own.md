@@ -1,8 +1,7 @@
-# Run Your Own Tessellate Server
-
 Tessellate includes a [NodeJS](http://nodejs.org) server that hosts the front end and provides the [REST API](http://tessellate.kyper.io/docs/index.html). Tessellate is built so that you can easily create and run your own contained instance of the Tessellate API server.
 
-#### WARNING: This is advanced, and is only nessesary if you don't want to use [tessellate.kyper.io](http://tessellate.kyper.io), which is an already hosted version of this server.
+**WARNING:**
+This is advanced, and is only necessary if you don't want to use [tessellate.kyper.io](http://tessellate.kyper.io), which is an already hosted version of this server.
 
 ## Environment Variables
 In order for the server to function correctly you must set the following environment variables. On mac that means adding them to your `~/.bash_profile` file or other bash profile you may have setup.

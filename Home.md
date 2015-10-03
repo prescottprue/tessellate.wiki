@@ -12,6 +12,5 @@ There are a few helper libraries for interacting with the service (instead of ma
 [REST API DOCUMENTATION](tessellate.kyper.io/docs/index.html)
 
 ## Run your own Tessellate instance
-Read [Run-Your-Own](https://github.com/kypertech/tessellate/wiki/Run-Your-Own)
 
 Read [Run-Your-Own](Run-Your-Own)
